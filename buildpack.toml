@@ -90,16 +90,16 @@ api = "0.7"
     name = "BP_NODE_PROJECT_PATH"
 
   [[metadata.dependencies]]
-    cpes = ["cpe:2.3:a:gradle:gradle:9.8.2:*:*:*:*:*:*:*"]
+    cpes = ["cpe:2.3:a:gradle:gradle:9.9.3:*:*:*:*:*:*:*"]
     id = "gradle"
     name = "Gradle"
-    purl = "pkg:generic/gradle@9.8.2"
-    sha256 = "21bd5da2de49b642904077f38c0efdc7778e92b3ed0889392dca61b97e389607"
-    source = "https://downloads.gradle.org/distributions/gradle-9.8.2-src.zip"
-    source-sha256 = "96c9aba0564daa2998f578b589eba9ae1f6656e368fde85f7132e05321bab553"
+    purl = "pkg:generic/gradle@9.9.3"
+    sha256 = "4f2135b741f272acc88c168a52202a0a63fceee0cd61ee753da79694cd2b1e4b"
+    source = "https://downloads.gradle.org/distributions/gradle-9.9.3-src.zip"
+    source-sha256 = "323a8bd94850672413cb4961d2172aa54bc3786193d8ee66edc133c9b143c4d5"
     stacks = ["io.buildpacks.stacks.bionic", "io.paketo.stacks.tiny", "*"]
-    uri = "https://downloads.gradle.org/distributions/gradle-9.8.2-bin.zip"
-    version = "9.8.2"
+    uri = "https://downloads.gradle.org/distributions/gradle-9.9.3-bin.zip"
+    version = "9.9.3"
 
     [[metadata.dependencies.licenses]]
       type = "Apache-2.0"
